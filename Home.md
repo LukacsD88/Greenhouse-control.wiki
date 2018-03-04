@@ -16,3 +16,6 @@ Used sensors:
 DHT22 (2 pieces)
 LDR sensor (for light measurement)
 
+Architecture of the project:
+
+

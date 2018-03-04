@@ -9,3 +9,10 @@ Follow the steps from this youtube video:
 https://www.youtube.com/watch?v=FhmG5J-AHrg
 
 
+# #1: Greenhouse humidity control
+
+Used sensors:
+
+DHT22 (2 pieces)
+LDR sensor (for light measurement)
+

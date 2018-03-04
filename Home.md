@@ -18,4 +18,5 @@ LDR sensor (for light measurement)
 
 Architecture of the project:
 
+![](https://github.com/LukacsD88/Greenhouse-control/blob/master/Folia_architecture_01.JPG)
 
